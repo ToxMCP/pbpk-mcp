@@ -124,6 +124,7 @@ misuse-prevention-live-test: ## Run the named live misuse-prevention regression 
 runtime-contract-test: ## Run the local runtime contract tests that do not require the live stack
 	$(PY) scripts/check_runtime_contract_env.py
 	$(MAKE) misuse-prevention-test PY=$(PY)
+	$(PY) -m pytest -q tests/test_agent_checkpoint_compatibility.py
 	$(PY) scripts/generate_contract_artifacts.py --check
 	$(PY) scripts/check_release_metadata.py
 	$(PY) scripts/validate_model_manifests.py --strict --require-explicit-ngra --curated-publication-set
