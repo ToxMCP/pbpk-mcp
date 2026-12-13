@@ -1,5 +1,5 @@
 {
-  "bundleSha256": "94e91fbda157af500cae6e2f3fd520f046bdd5a5be5198424ae13a0bf65dc701",
+  "bundleSha256": "44b9f9f8544f5cedd75012c8e6ac86998b2c6bab250592072fc30f91ed8e2bac",
   "contractVersion": "pbpk-mcp.v1",
   "fileCount": 449,
   "files": [
@@ -24,8 +24,8 @@
     {
       "group": "root",
       "relativePath": "CHANGELOG.md",
-      "sha256": "f4677c57dc5e010c30c45fd1c2cfe27295fa7b9915819b8b078fed1ee51efb8c",
-      "sizeBytes": 27963
+      "sha256": "652d2d3d1f166e5f54d39368da1081bd5116be774cc21ecec08cc57febec193e",
+      "sizeBytes": 28334
     },
     {
       "group": "root",
@@ -54,8 +54,8 @@
     {
       "group": "root",
       "relativePath": "Makefile",
-      "sha256": "df6c1051d04c0668f3daed9d3585bd1d593e592e8c57a0f9497aaddfc624a103",
-      "sizeBytes": 8243
+      "sha256": "83732d6f910050ac11ad9ba483771ddab43a72af70a0e88029db86e949cda999",
+      "sizeBytes": 8308
     },
     {
       "group": "root",
@@ -102,14 +102,14 @@
     {
       "group": "root",
       "relativePath": "pyproject.toml",
-      "sha256": "8ef705efbbb947583a2e5280a1d57453127a1402702046b26f28a77ff41a3159",
-      "sizeBytes": 3011
+      "sha256": "271d7cb0fd0a9f2ffc07133124f971f47311c37c2f9b2fc8fb5fd48347f659cc",
+      "sizeBytes": 3088
     },
     {
       "group": "root",
       "relativePath": "uv.lock",
-      "sha256": "60705fa46a40ee5a80a13b5324b02b2bef01c815781202aa8df87df16dd6e18b",
-      "sizeBytes": 839990
+      "sha256": "59caf656c5215d807da2ac33bcc72f2d1235a440ec110e03ee3243bffa13ca07",
+      "sizeBytes": 843222
     },
     {
       "group": "root",
@@ -1962,8 +1962,8 @@
     {
       "group": "verification",
       "relativePath": "tests/test_agent_checkpoint_compatibility.py",
-      "sha256": "13800d9d9d3d13fdb28b33b49b48c7324e40a6548f613d90ce07aba0244269a9",
-      "sizeBytes": 1060
+      "sha256": "5a3c7df44efb83506e4560ecf31edf263e2648457a3b73f8365b56c6d89865de",
+      "sizeBytes": 1920
     },
     {
       "group": "verification",
@@ -2748,5 +2748,5 @@
     ],
     "mode": "staged-source-tree-equivalent"
   },
-  "totalBytes": 4721139
+  "totalBytes": 4725744
 }

@@ -183,7 +183,7 @@
       "classification": "supporting",
       "relativePath": "docs/architecture/release_bundle_manifest.json",
       "role": "whole release bundle hash inventory",
-      "sha256": "388e1e371eb5e380e2a1117c989ddd9d87341f369f5f1874cb3cb2b99859f97e"
+      "sha256": "19dbbe2694cead6d029d4ce46cbb7572837d75c33d00140d8b5d8d4d413ff779"
     },
     {
       "classification": "supporting",
