@@ -6,10 +6,26 @@
 [![Release](https://img.shields.io/github/v/release/ToxMCP/pbpk-mcp?sort=semver)](https://github.com/ToxMCP/pbpk-mcp/releases)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
-> Part of **ToxMCP** Suite → https://github.com/ToxMCP/toxmcp
+**PBPK MCP connects AI assistants to physiologically based pharmacokinetic (PBPK) models.** Compare concentrations in blood and tissues over time, test which assumptions change the results and check predictions against observations.
 
-**Public MCP endpoint for physiologically based pharmacokinetic (PBPK) simulation, qualification, and dossier export.**  
-Expose PK-Sim / MoBi `.pkml`, MCP-ready `rxode2` `.R`, deterministic and population runs, and OECD-oriented validation/reporting to any MCP-aware agent (Codex CLI, Gemini CLI, Claude Code, etc.).
+Run PK-Sim, MoBi and compatible `rxode2` models. Population simulations use `rxode2`. Export results and supporting evidence for review.
+
+[Quick start](#quick-start) · [Model capabilities](#capability-matrix) · [ToxMCP suite](https://github.com/ToxMCP/toxmcp)
+
+<details>
+<summary>Worked example · Can plasma exposure stay nearly the same while kidney exposure doubles?</summary>
+
+Two local R runs of the [public synthetic model](https://github.com/ToxMCP/pbpk-mcp/blob/94703454b7fe2eb721731db88681dfe05fa1ea94/reference_models/reference_compound_population_rxode2_model.R) used the same one-hour infusion. The second run doubled the kidney-to-plasma partition coefficient from **2.4 to 4.8** and kept all other inputs fixed.
+
+Over 24 hours, the area under the concentration curve (AUC) changed by **less than 0.02% in plasma**. In kidney tissue it rose from **55.3 to 110.5 µM·h**.
+
+![Modelled concentrations over 24 hours. Plasma exposure barely changes while kidney tissue exposure nearly doubles.](./assets/pbpk-tissue-exposure.svg)
+
+Looking only at plasma would hide that difference. If the kidney is the tissue of interest, what evidence supports the partition coefficient? This example illustrates model sensitivity. It cannot establish kidney injury.
+
+</details>
+
+At [in4R](https://www.in4r.ai/services/next-generation-risk-assessment), [Ivo Djidrovski, PhD](https://www.in4r.ai/founder) helps safety assessors relate modelled concentrations to product use and bioactivity data.
 
 ## Architecture
 
