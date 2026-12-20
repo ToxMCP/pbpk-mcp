@@ -4,6 +4,11 @@ All notable changes to this project should be documented in this file.
 
 ## Unreleased
 
+### Security
+
+- Updated LangChain Core, LangGraph and its SQLite integration to versions that use MeteorJSON through the agent dependency chain. The backend no longer installs orjson. Sync the locked environment or install into a fresh environment to avoid retaining an unused copy.
+- Added SQLite store and checkpoint reopening coverage to the runtime contract checks.
+
 ## v0.5.0 - 2026-10-01
 
 ### Fixed

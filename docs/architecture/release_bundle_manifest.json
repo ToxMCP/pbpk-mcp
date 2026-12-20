@@ -1,7 +1,7 @@
 {
-  "bundleSha256": "f32aa85977697b7adef6f0579be62ca32edddee0c8f0d376ec7c63613649612d",
+  "bundleSha256": "44b9f9f8544f5cedd75012c8e6ac86998b2c6bab250592072fc30f91ed8e2bac",
   "contractVersion": "pbpk-mcp.v1",
-  "fileCount": 448,
+  "fileCount": 449,
   "files": [
     {
       "group": "root",
@@ -24,8 +24,8 @@
     {
       "group": "root",
       "relativePath": "CHANGELOG.md",
-      "sha256": "f4677c57dc5e010c30c45fd1c2cfe27295fa7b9915819b8b078fed1ee51efb8c",
-      "sizeBytes": 27963
+      "sha256": "652d2d3d1f166e5f54d39368da1081bd5116be774cc21ecec08cc57febec193e",
+      "sizeBytes": 28334
     },
     {
       "group": "root",
@@ -54,8 +54,8 @@
     {
       "group": "root",
       "relativePath": "Makefile",
-      "sha256": "df6c1051d04c0668f3daed9d3585bd1d593e592e8c57a0f9497aaddfc624a103",
-      "sizeBytes": 8243
+      "sha256": "83732d6f910050ac11ad9ba483771ddab43a72af70a0e88029db86e949cda999",
+      "sizeBytes": 8308
     },
     {
       "group": "root",
@@ -102,14 +102,14 @@
     {
       "group": "root",
       "relativePath": "pyproject.toml",
-      "sha256": "c13fb62dbdf52f48bb054576b119bc458eeb920c21e5e6ddc4974f75ab29db1e",
-      "sizeBytes": 3008
+      "sha256": "271d7cb0fd0a9f2ffc07133124f971f47311c37c2f9b2fc8fb5fd48347f659cc",
+      "sizeBytes": 3088
     },
     {
       "group": "root",
       "relativePath": "uv.lock",
-      "sha256": "6baa697ae82235152df7685c4e6a9353d3163cc4f43a6fd8e1bb187589e46fc8",
-      "sizeBytes": 806391
+      "sha256": "59caf656c5215d807da2ac33bcc72f2d1235a440ec110e03ee3243bffa13ca07",
+      "sizeBytes": 843222
     },
     {
       "group": "root",
@@ -144,31 +144,31 @@
     {
       "group": "governance",
       "relativePath": ".github/workflows/ci.yml",
-      "sha256": "2825ac2bc71c2a42667d5aed0da97528eb096a22db964878bd6c50c69f58c828",
+      "sha256": "51b9e05ff846ea87512227b8ddec9d894e6db72aea205db487c2a3d5816cf7a3",
       "sizeBytes": 4489
     },
     {
       "group": "governance",
       "relativePath": ".github/workflows/dependency-audit.yml",
-      "sha256": "86f80956e34741b28e487a1e4d137fd05eeffa5aa15747f5968bd50ae4634aa3",
+      "sha256": "c985a6a7fbdc14f9eafacfa81a74b3ab0c0fde789842bd3dd16ed59a5b96eb23",
       "sizeBytes": 1120
     },
     {
       "group": "governance",
       "relativePath": ".github/workflows/model-smoke.yml",
-      "sha256": "958b9e38bb181aa08af3c96959ed714d97ad0f1ce1c5fdf40e78eb1450ba05a4",
-      "sizeBytes": 2653
+      "sha256": "6b75fdef970f22d5cfd9495b3080b6216490fc67549c84e9ce648f4ff96c2caf",
+      "sizeBytes": 2647
     },
     {
       "group": "governance",
       "relativePath": ".github/workflows/release-artifacts.yml",
-      "sha256": "caf76c3fd7d1ee09a92d465d529c92afd2d02475af66c952f29b0fbb206905fe",
+      "sha256": "47a7fb06da5b0a6ad1868c76b228a17721ea2a1fcd171bd6b64564dcb69649ec",
       "sizeBytes": 1667
     },
     {
       "group": "governance",
       "relativePath": ".github/workflows/sdk2-transport.yml",
-      "sha256": "8ac42c752a2608bdb2660aa7d9b0eceefd3860373bfa79372ce249c1925dc5e9",
+      "sha256": "4307a7713942225525a2c98240d8032cefb44a8a37f91680869e0f49e69e24c1",
       "sizeBytes": 3822
     },
     {
@@ -1104,8 +1104,8 @@
     {
       "group": "root",
       "relativePath": "sdk2/Dockerfile",
-      "sha256": "c8776773155f7ae1d6bed5e47894fce3c5bd1d9b6e8a3e3cfcdd81579d133262",
-      "sizeBytes": 336
+      "sha256": "1493d5d3287238deba72822abef87a070d7ed48c55d079b13586829e4f968f23",
+      "sizeBytes": 408
     },
     {
       "group": "root",
@@ -1122,8 +1122,8 @@
     {
       "group": "root",
       "relativePath": "sdk2/uv.lock",
-      "sha256": "9fd1af81805003047acac7e8f8625389d7fec4073bc57df8a72d24e913f9cd20",
-      "sizeBytes": 167834
+      "sha256": "6d725c7aae937255a30651ea3a70b884757a14a8a9a5e9ef442a4cb42be426b1",
+      "sizeBytes": 167857
     },
     {
       "group": "root",
@@ -1224,8 +1224,8 @@
     {
       "group": "root",
       "relativePath": "sdk2/tests/compatibility/legacy-client/uv.lock",
-      "sha256": "a0f90340e49ccb1d829506235fb1e697704434e9e5d340eb0f68cb62b05c7015",
-      "sizeBytes": 189509
+      "sha256": "bf95a34d6ef732c37d70d8b133dfc1807c504981cdafccab18e6bb657421cdb0",
+      "sizeBytes": 189512
     },
     {
       "group": "source",
@@ -1506,8 +1506,8 @@
     {
       "group": "source",
       "relativePath": "src/mcp_bridge/agent/langchain_scaffolding.py",
-      "sha256": "9ed49dbeabfcb2d1e6cdd70e62516eb8b05483a69424515f5b92c5803a91d272",
-      "sizeBytes": 40072
+      "sha256": "928d11b088435b2484c9ca055f78b30ef6a5892ccf4859671d7a66d70057f666",
+      "sizeBytes": 40260
     },
     {
       "group": "source",
@@ -1958,6 +1958,12 @@
       "relativePath": "src/mcp_bridge/util/concurrency.py",
       "sha256": "9e5a3481efcb2e212cc6536a928c3fdc08d2209ce7a8bcb84f6c019177eeff8d",
       "sizeBytes": 481
+    },
+    {
+      "group": "verification",
+      "relativePath": "tests/test_agent_checkpoint_compatibility.py",
+      "sha256": "5a3c7df44efb83506e4560ecf31edf263e2648457a3b73f8365b56c6d89865de",
+      "sizeBytes": 1920
     },
     {
       "group": "verification",
@@ -2700,7 +2706,7 @@
     "operations": 34,
     "root": 120,
     "source": 122,
-    "verification": 62
+    "verification": 63
   },
   "id": "pbpk-release-bundle-manifest.v1",
   "packageVersion": "0.5.0",
@@ -2742,5 +2748,5 @@
     ],
     "mode": "staged-source-tree-equivalent"
   },
-  "totalBytes": 4686197
+  "totalBytes": 4725744
 }
