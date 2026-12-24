@@ -45,7 +45,7 @@ Use it to answer three questions quickly:
 2. [Capability Matrix](./capability_matrix.md)
 3. [Exposure-led NGRA Role](./exposure_led_ngra_role.md)
 4. [Dual-backend architecture](./dual_backend_pbpk_mcp.md)
-5. [Release notes](../releases/v0.5.0.md)
+5. [Release notes](../releases/v0.5.1.md)
 
 ## Public Companions
 

@@ -300,13 +300,13 @@ _CONTRACT_MANIFEST_JSON = r"""
       "classification": "supporting",
       "relativePath": "docs/architecture/toxmcp_suite_index.md",
       "role": "cross-service suite routing guide",
-      "sha256": "9a0715d60a30f72e64670d1d53a5f61602b47111fb0e0fbba99b0f472e344b75"
+      "sha256": "60ff697103db15261b2568e78a7206666ec442022389991ba32789f5f03ffb65"
     },
     {
       "classification": "supporting",
       "relativePath": "docs/architecture/release_bundle_manifest.json",
       "role": "whole release bundle hash inventory",
-      "sha256": "19dbbe2694cead6d029d4ce46cbb7572837d75c33d00140d8b5d8d4d413ff779"
+      "sha256": "445bf2f549166158d760130a3fac86c82cc2b6d18d1945eb600b60d03c7b7604"
     },
     {
       "classification": "supporting",
@@ -452,9 +452,9 @@ _CONTRACT_MANIFEST_JSON = r"""
 
 _RELEASE_BUNDLE_MANIFEST_JSON = r"""
 {
-  "bundleSha256": "44b9f9f8544f5cedd75012c8e6ac86998b2c6bab250592072fc30f91ed8e2bac",
+  "bundleSha256": "f640e7189febba06d37eefd194eed39f75537fdc9c72ff65808fe35fcd9f5325",
   "contractVersion": "pbpk-mcp.v1",
-  "fileCount": 449,
+  "fileCount": 451,
   "files": [
     {
       "group": "root",
@@ -465,7 +465,7 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "root",
       "relativePath": ".env.example",
-      "sha256": "d2cc2b8147875176ac78f595dd26b2e90a64e990384817876aaa9f1c813f31b1",
+      "sha256": "d0320ed51cb704ce973a2f05539244c5bd26fa7526430346de122318886c7c35",
       "sizeBytes": 3913
     },
     {
@@ -477,8 +477,8 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "root",
       "relativePath": "CHANGELOG.md",
-      "sha256": "652d2d3d1f166e5f54d39368da1081bd5116be774cc21ecec08cc57febec193e",
-      "sizeBytes": 28334
+      "sha256": "e6bb690ebfd5f9e7f9890992565976af43af318939f85a9f76e1392d102546fb",
+      "sizeBytes": 28902
     },
     {
       "group": "root",
@@ -513,8 +513,8 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "root",
       "relativePath": "README.md",
-      "sha256": "ba6caae267e6cd758a1b3795ee805d328a9586b98b49adf995cb7aca8df23453",
-      "sizeBytes": 59192
+      "sha256": "5650a713a7d501f773b74fbd0af878d57b2dd7623ccbfc1a7b996b1fa1ff0b66",
+      "sizeBytes": 61069
     },
     {
       "group": "root",
@@ -525,7 +525,7 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "root",
       "relativePath": "docker-compose.celery.yml",
-      "sha256": "38b5df56972264c9a45540a356b6f32f2f1561913eee14f0cd6635b1771e0f14",
+      "sha256": "1b67d7d748d8121048bd230a9fe792ee3644cba260fd7143bcba2b5789e0b6b1",
       "sizeBytes": 2202
     },
     {
@@ -555,13 +555,13 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "root",
       "relativePath": "pyproject.toml",
-      "sha256": "271d7cb0fd0a9f2ffc07133124f971f47311c37c2f9b2fc8fb5fd48347f659cc",
+      "sha256": "4c5763399f1362cdece25781812f1ba5735771a8a782f88a7e5da2e1a4470744",
       "sizeBytes": 3088
     },
     {
       "group": "root",
       "relativePath": "uv.lock",
-      "sha256": "59caf656c5215d807da2ac33bcc72f2d1235a440ec110e03ee3243bffa13ca07",
+      "sha256": "4ee979bbfb71537b24f75f20fd6354059e6d6dd4f4270018093fee44576c0cc1",
       "sizeBytes": 843222
     },
     {
@@ -629,6 +629,12 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
       "relativePath": ".github/workflows/semgrep.yml",
       "sha256": "9d5c44cf33328d6395c19c26607499bfe0d28d307a2aca8ffffb73fd194fdbbe",
       "sizeBytes": 480
+    },
+    {
+      "group": "root",
+      "relativePath": "assets/pbpk-tissue-exposure.svg",
+      "sha256": "5a3428c383cc947979616c537fae3a20aab5465d8ff41dda4433322208eb95e5",
+      "sizeBytes": 25445
     },
     {
       "group": "root",
@@ -783,7 +789,7 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "documentation",
       "relativePath": "docs/architecture/toxmcp_suite_index.md",
-      "sha256": "9a0715d60a30f72e64670d1d53a5f61602b47111fb0e0fbba99b0f472e344b75",
+      "sha256": "60ff697103db15261b2568e78a7206666ec442022389991ba32789f5f03ffb65",
       "sizeBytes": 3300
     },
     {
@@ -1163,6 +1169,12 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
       "relativePath": "docs/releases/v0.5.0.md",
       "sha256": "fb0c7ca95ec16dfdc565953f324df2858f13e29f32a3a17f36f1db6923180adf",
       "sizeBytes": 4045
+    },
+    {
+      "group": "documentation",
+      "relativePath": "docs/releases/v0.5.1.md",
+      "sha256": "e377f724831ae1bcc8f084e4a4921a3a1e6ce46ce51a86f484f4bfbf378baea3",
+      "sizeBytes": 1151
     },
     {
       "group": "documentation",
@@ -1563,7 +1575,7 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "root",
       "relativePath": "sdk2/README.md",
-      "sha256": "39f46792ac5c49b0a8689fbfd74bd2e809017a77f8fb15364865389c1c76704c",
+      "sha256": "1b513ae86d711c0a9eaefaee23677c00b30bc24469f6acb13c807b1f3b3df481",
       "sizeBytes": 3891
     },
     {
@@ -1815,7 +1827,7 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "source",
       "relativePath": "src/mcp_bridge/__init__.py",
-      "sha256": "c7498898d3e71c6dd12e0f6be17579dd323a6ab8b5c7a9524591b39fa315a174",
+      "sha256": "e4b24368fbc4a8b6b4c3218d94e72aa3be63e5d24929dd37dca937e8e83cde96",
       "sizeBytes": 311
     },
     {
@@ -1827,7 +1839,7 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     {
       "group": "source",
       "relativePath": "src/mcp_bridge/config.py",
-      "sha256": "3e99919ab12be03027b635fdeee97540f2408f0954d3125f6e59fee37e7c5035",
+      "sha256": "a60d43d9992d371a03f73024bd51f016ac682a2da8bc6fac0e4bcaf892538378",
       "sizeBytes": 25387
     },
     {
@@ -3154,15 +3166,15 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
   "groupCounts": {
     "container": 3,
     "contract": 17,
-    "documentation": 80,
+    "documentation": 81,
     "governance": 10,
     "operations": 34,
-    "root": 120,
+    "root": 121,
     "source": 122,
     "verification": 63
   },
   "id": "pbpk-release-bundle-manifest.v1",
-  "packageVersion": "0.5.0",
+  "packageVersion": "0.5.1",
   "selectionPolicy": {
     "acyclicIntegrityExclusions": [
       "docs/architecture/release_bundle_manifest.json",
@@ -3201,7 +3213,7 @@ _RELEASE_BUNDLE_MANIFEST_JSON = r"""
     ],
     "mode": "staged-source-tree-equivalent"
   },
-  "totalBytes": 4725744
+  "totalBytes": 4754785
 }
 """
 

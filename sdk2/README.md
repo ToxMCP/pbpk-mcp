@@ -1,6 +1,6 @@
 # Optional stable SDK2 transport for PBPK MCP
 
-**Unreleased review candidate.** This separate `pbpk-mcp-sdk2` package uses stable MCP Python SDK 2.2.0 for protocol `2026-07-28`. The PBPK backend remains v0.5.0 with its original dependencies, scientific contracts and deprecated Python `mcp` compatibility imports.
+**Unreleased review candidate.** This separate `pbpk-mcp-sdk2` package uses stable MCP Python SDK 2.2.0 for protocol `2026-07-28`. The PBPK backend remains v0.5.1 with its original dependencies, scientific contracts and deprecated Python `mcp` compatibility imports.
 
 The environments must stay separate: the deprecated backend `mcp` package and official SDK `mcp` package share a name. Do not add the SDK dependency to the backend environment. The transport delegates domain calls to a fixed backend origin; simulations, authentication, role checks, confirmations, idempotency, jobs, deadlines, cancellation, audit and persistence remain owned by the backend. It does not implement new scientific algorithms or durable MCP tasks.
 

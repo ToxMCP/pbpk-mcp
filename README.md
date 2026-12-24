@@ -101,7 +101,15 @@ See `benchmarks/regulatory_goldset/regulatory_goldset_summary.md` for the curren
 
 Local jobs report their deadline as `timeout` promptly. A running backend call cannot be terminated by a Python thread timeout: its result is discarded and it continues to occupy one slot in the bounded backend pool until it exits. Backend calls still queued at the deadline are cancelled. Explicit cancellation also prevents a queued backend from starting. Use backend-enforced process/job cancellation when a workload requires hard termination; shutdown of the local service also does not kill a running simulation.
 
-## What's new in v0.5.0
+## What's new in v0.5.1
+
+- Updated aiohttp, joserfc, certifi, Werkzeug and other locked dependencies to versions without known advisories.
+- Removed orjson from the backend dependency tree by updating LangChain Core, LangGraph and its SQLite integration. Install into a fresh environment so an unused copy is not retained.
+- Supported current LangGraph checkpoint persistence APIs, with tests that reopen saved checkpoints.
+
+See the [v0.5.1 release notes](docs/releases/v0.5.1.md). Models, tools and published schemas are unchanged.
+
+### Previously in v0.5.0
 
 - Enforced single-use replay rejection for bearer tokens that carry `jti` claims, so repeated presentation of the same token identifier is now treated as an auth failure instead of silently succeeding.
 - Upgraded `/mcp` to the MCP `2025-11-25` JSON-RPC behavior, including clean success/error response shapes, standard tool schemas, structured tool results, and standard MCP resources exposed through `pbpk://` URIs.
@@ -362,7 +370,7 @@ The default local packaged stack is defined in `docker-compose.celery.yml`. An e
 | `R_MAX_VSIZE` | `2G` | Caps R virtual memory use inside the current local worker setup. |
 | `DOTNET_GCHeapLimitPercent` | `60` | Constrains the .NET heap used by the OSPSuite runtime. |
 | `PBPK_ENABLE_SRC_OVERLAY` | `false` | Keeps `/app/src` out of import precedence by default; `docker-compose.overlay.yml` sets it to `true` for workspace-override development. |
-| `SERVICE_VERSION` | `0.5.0` | Exposed through `/health` and compose-level runtime metadata. |
+| `SERVICE_VERSION` | `0.5.1` | Exposed through `/health` and compose-level runtime metadata. |
 | `AUTH_ALLOW_ANONYMOUS` | `true` | Development-friendly local default; do not expose beyond localhost without hardening. |
 | `PBPK_BIND_HOST` | `127.0.0.1` | Host/interface used by the hardened overlay when publishing the API port. |
 | `PBPK_BIND_PORT` | `8000` | Host port used by the hardened overlay when publishing the API port. |

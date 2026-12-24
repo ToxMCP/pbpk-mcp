@@ -39,7 +39,7 @@ services:
       ADAPTER_TIMEOUT_MS: "10000"
       R_MAX_VSIZE: 2G
       PBPK_ENABLE_SRC_OVERLAY: "false"
-      SERVICE_VERSION: "0.5.0"
+      SERVICE_VERSION: "0.5.1"
     volumes:
       - ./var:/app/var
     healthcheck:

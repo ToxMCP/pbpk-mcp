@@ -177,13 +177,13 @@
       "classification": "supporting",
       "relativePath": "docs/architecture/toxmcp_suite_index.md",
       "role": "cross-service suite routing guide",
-      "sha256": "9a0715d60a30f72e64670d1d53a5f61602b47111fb0e0fbba99b0f472e344b75"
+      "sha256": "60ff697103db15261b2568e78a7206666ec442022389991ba32789f5f03ffb65"
     },
     {
       "classification": "supporting",
       "relativePath": "docs/architecture/release_bundle_manifest.json",
       "role": "whole release bundle hash inventory",
-      "sha256": "19dbbe2694cead6d029d4ce46cbb7572837d75c33d00140d8b5d8d4d413ff779"
+      "sha256": "445bf2f549166158d760130a3fac86c82cc2b6d18d1945eb600b60d03c7b7604"
     },
     {
       "classification": "supporting",

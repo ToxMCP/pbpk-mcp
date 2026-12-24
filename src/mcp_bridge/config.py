@@ -250,7 +250,7 @@ class AppConfig(BaseModel):
     def _normalise_service_metadata(cls, value: Any, info: ValidationInfo) -> str:
         default = cls.model_fields[info.field_name].default
         if info.field_name == "service_version" and not default:
-            default = __version__ or "0.5.0"
+            default = __version__ or "0.5.1"
         if value is None:
             return str(default)
         text = str(value).strip()

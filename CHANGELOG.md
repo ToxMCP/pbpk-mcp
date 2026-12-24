@@ -4,10 +4,26 @@ All notable changes to this project should be documented in this file.
 
 ## Unreleased
 
+## v0.5.1 - 2026-12-24
+
 ### Security
 
+- Refreshed aiohttp, certifi, graphql-core, joserfc, langgraph-sdk, multidict, Werkzeug and Black in the committed locks to versions without known advisories.
 - Updated LangChain Core, LangGraph and its SQLite integration to versions that use MeteorJSON through the agent dependency chain. The backend no longer installs orjson. Sync the locked environment or install into a fresh environment to avoid retaining an unused copy.
 - Added SQLite store and checkpoint reopening coverage to the runtime contract checks.
+
+### Fixed
+
+- Supported current LangGraph checkpoint persistence APIs.
+
+### Added
+
+- An isolated `pbpk-mcp-sdk2` transport package under `sdk2/`. It remains a separate review candidate and is not part of the `mcp-bridge` distribution.
+
+### Changed
+
+- Pinned CI actions to verified upstream releases.
+- Illustrated in the README how tissue partitioning affects PBPK exposure estimates.
 
 ## v0.5.0 - 2026-10-01
 
